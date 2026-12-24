@@ -1,0 +1,20 @@
+Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International
+(CC BY-NC-ND 4.0)
+
+Copyright (c) 2027 Filip Pietrykowski
+Project: Szkoleniowy Defibrylator AED (X3-27)
+
+This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives
+4.0 International License.
+
+To view a copy of this license, visit:
+https://creativecommons.org/licenses/by-nc-nd/4.0/
+
+Scope and exclusions:
+- Applies to original firmware code, wiring diagrams, PCB/CAD designs, and
+  documentation authored by Filip Pietrykowski in this repository.
+- Third-party hardware (e.g., ESP32, HC-12, DFPlayer Mini, displays) and external
+  libraries remain subject to their own licenses and manufacturers' rights.
+- AI-generated audio materials (including voice prompts generated with tools such
+  as ElevenLabs) are excluded from this license and remain subject to the terms of
+  their respective platforms and source tools.
