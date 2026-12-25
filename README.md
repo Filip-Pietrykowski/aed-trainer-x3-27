@@ -65,5 +65,9 @@ Każdy z plików audio należy umieszczać z osobna. Wynika to z ich indeksowani
 ### Ostrzeżenia
 Zabrania się wyciągania kart pamięci podczas działania urządzenia. Może to spowodować uszkodzenie systemu plików.
 
+## Errata / Znane problemy
+Płyta główna `aed-trainer-x3-27_DEF_v1-0`, o numerze: `MBA01092026001`: błąd w połączeniu diody LED1.<br>
+Płyta główna `aed-trainer-x3-27_REM_v1-0`, o numerze: `RMA01092026001`: błąd w połączeniu diody LED2.
+
 ---
 Oficjalne wydanie wersji v1.0 nastąpi w roku 2027
